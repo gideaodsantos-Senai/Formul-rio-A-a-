@@ -38,7 +38,7 @@
 
             <label for="">Planeta de Origem:</label><br>
             <select id="planeta" required>
-                <option value="">Selecione:</option>
+                <option>Selecione:</option>
                 <option value="Planeta Terra">Planeta Terra</option>
                 <option value="Planeta Namekusei">Planeta Namekusei</option>
                 <option value="Planeta Vegeta">Planeta Vegeta</option>
@@ -63,34 +63,35 @@
             <br>
 
             <label for="">Trabalho:</label>
-            <div class="trabalho" id="trabalho">
-                <input type="radio" required> Autonomo
-                <input type="radio" required> Empregado CLT
-                <input type="radio" required> Empresario
-                <input type="radio" required> Tipo Goku
+            <div>
+                <input type="radio" name="cargo" value="Autonomo" id="trabalho" required> Autonomo
+                <input type="radio" name="cargo" value="Empregado CLT" id="trabalho" required> Empregado CLT
+                <input type="radio" name="cargo" value="Empresario" id="trabalho" required> Empresario
+                <input type="radio" name="cargo" value="Tipo Goku" id="trabalho" required> Tipo Goku
             </div>
         </fieldset>
 
         <br>
 
-        <fieldset class="perfeito">
+        <fieldset>
             <legend>Seu Açai é perfeito de que jeito?</legend>
-            <input type="checkbox" id="jeito" required> Puro
-            <input type="checkbox" id="jeito" required> Com Banana
-            <input type="checkbox" id="jeito" required> Com Morango
-            <input type="checkbox" id="jeito" required> Com Granola
-            <input type="checkbox" id="jeito" required> Tem gosto de Terra
+            <input type="checkbox" name="sabor" value="Puro" id="perfeito" required> Puro
+            <input type="checkbox" name="sabor" value="Com Banana" id="perfeito" required> Com Banana
+            <input type="checkbox" name="sabor" value="Com Morango" id="perfeito" required> Com Morango
+            <input type="checkbox" name="sabor" value="Com Granola" id="perfeito" required> Com Granola
+            <input type="checkbox" name="sabor" value="Tem Gosto Da Terra" id="perfeito" required> Tem gosto de Terra
         </fieldset>
 
         <br>
 
-        <fieldset class="tamanhocopo">
+        <fieldset>
             <legend>Qual o tamanho preferido?</legend>
-            <input type="radio" id="tamanho" required> 500ml
-            <input type="radio" id="tamanho" required> 300ml
-            <input type="radio" id="tamanho" required> 100ml
-            <input type="radio" id="tamanho" required> Casquinha
-            <input type="radio" id="tamanho" required> Qual parte do gosto de terra você não entendeu?
+            <input type="radio" name="tamanho" value="500ml" id="tamanhocopo" required> 500ml
+            <input type="radio" name="tamanho" value="300ml" id="tamanhocopo" required> 300ml
+            <input type="radio" name="tamanho" value="100ml" id="tamanhocopo" required> 100ml
+            <input type="radio" name="tamanho" value="Casquinha" id="tamanhocopo" required> Casquinha
+            <input type="radio" name="tamanho" value="Qual parte do gosto de terra você não entendeu?" required> Qual
+            parte do gosto de terra você não entendeu?
         </fieldset>
 
         <br>
